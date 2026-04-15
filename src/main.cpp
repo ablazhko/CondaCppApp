@@ -5,6 +5,7 @@
 #include <chrono>
 #include <iomanip>
 #include <ctime>
+#include <zip.h>
 
 #ifdef _WIN32
 #include <windows.h>
@@ -148,6 +149,8 @@ int main()
     }
 #endif
 
+    std::cout << "==========================\n";
+    std::cout << "Using libzip version: " << zip_libzip_version() << std::endl;
     std::cout << "==========================\n";
     return 0;
 }
